@@ -136,3 +136,14 @@ webgui:
   "db": "ss.sqlite"
 }
 ```
+
+#### 自定义首页皮肤
+
+在配置文件加 skin 字段即可自定义皮肤：
+
+```
+webgui:
+  use: true
+  skin: 'default'
+```
+皮肤的 html 文件位于路径`/plugins/webgui/public/views/skin`，可以自行添加。需要注意的是，以`fs_`开头的皮肤会占据首页的所有空间，需要自行加上“登录”“注册”按钮，而不以`fs_`开头则保留了顶部的导航栏。
