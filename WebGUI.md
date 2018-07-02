@@ -4,7 +4,7 @@
 
 1. 安装`shadowsocks-libev`
 
-2. 安装`Node.js` 6.*
+2. 安装`Node.js` 8.*
 
     建议采用[nodesource](https://github.com/nodesource/distributions)里边的方式安装
 
